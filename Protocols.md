@@ -28,16 +28,16 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
 
 ## Repository Release
 - [ ] Upload updated **"Excel Template"**.
-  - Versioning x.y.z
+  - Versioning `x.y.z`
 - [ ] Upload updated **"Reference Guides"** (TSV & PDF).
   - Make sure "text wrap" is on before export so all contents are legible in the PDF
   - Do not include "Editor Note" column
   - Clean up formatting (if applicable)
-  - Versioning x.y.z (same as template)
+  - Versioning `x.y.z` (same as template)
 - [ ] Upload updated **"Curation SOP"**.
-  - Versioning x.y (same as template, minus "z" changes since those don't come up in the protocol")
+  - Versioning `x.y` (same as template, minus "z" changes since those don't come up in the protocol")
 - [ ] Upload updated **"New Term Request SOP"**.
-  - Versioning x.y. (independent versioning since changes to the specification/template doesn't impact this protocol)
+  - Versioning `x.y` (independent versioning since changes to the specification/template doesn't impact this protocol)
 - [ ] Include `Release Notes` - tagging applicable GitHub `#issue` release notes.
 
 ### Versioning
