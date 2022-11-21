@@ -23,7 +23,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
         - `Style:` Warning
         - `Title:` Invalid Data
         - `Error message:` <br> Please use a value from the picklist associated with this field. <br> You can find valid input using the drop-down menu or in <br> the “Vocabulary” tab.
-    - Apply this from row 3-1522 (select range before, or apply after by copy/pasting updated cell) in the applicable column.
+    - Apply this from row `3-1522` (select range before, or apply after by copy/pasting updated cell) in the applicable column.
   - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
 
 ## Repository Release
