@@ -40,7 +40,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - Versioning x.y. (independent versioning since changes to the specification/template doesn't impact this protocol)
 - [ ] Include `Release Notes` - tagging applicable GitHub `#issue` release notes.
 
-### Versioning:
+### Versioning
 * **x** = changes to fields
 * **y** = changes to values/ontology IDs
 * **z** = changes definitions/formats/examples
