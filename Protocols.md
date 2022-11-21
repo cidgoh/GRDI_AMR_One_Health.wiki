@@ -1,0 +1,48 @@
+Protocols for updating GRDI-AMR-One-Health specification and repository resources.
+
+## New Fields
+- [ ] Add to **"Field Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
+  - Indicate if release included `label` and `ID` under "Editor Note" column.
+  - Flag changes and contact Rhiannon Cameron to update master specification.
+- [ ] Add to **Excel "Template"**.
+  - [ ] Add to `"Reference Guide"`
+  - [ ] Add to appropriate `"group"` tab
+  - [ ] Add to `"Merged Sheet"` tab
+  - [ ] Add vocabulary (if applicable) using the protocol below
+  - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
+
+## New Vocabulary
+- [ ] Add to **"Term Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
+- [ ] Add to **Excel Template**.
+  - [ ] Add column for corresponding field under `"Vocabulary"` tab (if not already present)
+    - Add missing data status terms (if applicable)
+    - Name the range (or expand existing named change if it didn't automatically capture the new term(s)).
+  - [ ] Add/Update field picklist in appropriate `"group"` tab.
+    - If this field did not already have a picklist (or an invalid data check) add one:
+      - `Data` > `Data Validation` > `Error Alert` > `[check] Show error alert after invalid data is entered`
+        - `Style:` Warning
+        - `Title:` Invalid Data
+        - `Error message:` <br> Please use a value from the picklist associated with this field. <br> You can find valid input using the drop-down menu or in <br> the “Vocabulary” tab.
+    - Apply this from row 3-1522 (select range before, or apply after by copy/pasting updated cell) in the applicable column.
+  - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
+
+## Repository Release
+- [ ] Upload updated **"Excel Template"**.
+  - Versioning x.y.z
+- [ ] Upload updated **"Reference Guides"** (TSV & PDF).
+  - Make sure "text wrap" is on before export so all contents are legible in the PDF
+  - Do not include "Editor Note" column
+  - Clean up formatting (if applicable)
+  - Versioning x.y.z (same as template)
+- [ ] Upload updated **"Curation SOP"**.
+  - Versioning x.y (same as template, minus "z" changes since those don't come up in the protocol")
+- [ ] Upload updated **"New Term Request SOP"**.
+  - Versioning x.y. (independent versioning since changes to the specification/template doesn't impact this protocol)
+- [ ] Include `Release Notes` - tagging applicable GitHub `#issue` release notes.
+
+### Versioning:
+* **x** = changes to fields
+* **y** = changes to values/ontology IDs
+* **z** = changes definitions/formats/examples
+
+_Incrementing up one point for any number of changes._
