@@ -1,5 +1,16 @@
 Protocols for updating GRDI-AMR-One-Health specification and repository resources.
 
+## Release Notes
+- [ ] When you start making changes to the specification package after a release, open a new [Release Note Tracking](https://github.com/cidgoh/GRDI_AMR_One_Health/issues/new/choose) issue.
+- [ ] If you know what your release version will be, update the `#.#.#` accordingly. Otherwise leave it be for now (see "Repository Release" protocol for versioning information).
+- [ ] Log all Updated / Template Fixes:
+- [ ] Log all Specification / Reference Guide / Protocol Changes
+- [ ] Right before release:
+  - [ ] Update the issue release note `#.#.#` (see "Repository Release" protocol for versioning information).
+  - [ ] Make sure the issue #number is mentioned in the new release notes
+- [ ] After release:
+  - [ ] Close the release nte issue thread. It will remain linked to the release.
+
 ## New Fields
 - [ ] Add to **"Field Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
   - Indicate if release included `label` and `ID` under "Editor Note" column.
@@ -38,7 +49,14 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - Versioning `x.y` (same as template, minus "z" changes since those don't come up in the protocol")
 - [ ] Upload updated **"New Term Request SOP"**.
   - Versioning `x.y` (independent versioning since changes to the specification/template doesn't impact this protocol)
-- [ ] Include `Release Notes` - tagging applicable GitHub `#issue` release notes.
+- [ ] **Draft a new release** ([Example](https://github.com/cidgoh/GRDI_AMR_One_Health/releases/tag/v4.2.1)):
+  - [ ] Release title: `GRDI-AMR specification package #.#.#`
+  - [ ] Choose a tag: `v#.#.#` (create a new tag)
+  - [ ] Include **"Contents:"** section that lists the files and their individual version information
+  - [ ] Include **"Updates:"** section with important information like "fixes", new fields, and a table of fields and their associated changes (e.g., picklist updates, ID/label changes, etc.).
+  - [ ] Include `Release Notes` - referencing applicable GitHub `#issue` release notes
+  - [ ] Set as the latest release
+  - [ ] Publish release
 
 ### Versioning
 * **x** = changes to fields
