@@ -9,7 +9,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - [ ] Update the issue release note `#.#.#` (see "Repository Release" protocol for versioning information).
   - [ ] Make sure the issue #number is mentioned in the new release notes
 - [ ] After release:
-  - [ ] Close the release nte issue thread. It will remain linked to the release.
+  - [ ] Close the release note issue thread. It will remain linked to the release.
 
 ## New Fields
 - [ ] Add to **"Field Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
@@ -21,6 +21,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - [ ] Add to `"Merged Sheet"` tab
   - [ ] Add vocabulary (if applicable) using the protocol below
   - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
+- [ ] Log changes in the active "release notes" issue.
 
 ## New Vocabulary
 - [ ] Add to **"Term Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
@@ -36,6 +37,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
         - `Error message:` <br> Please use a value from the picklist associated with this field. <br> You can find valid input using the drop-down menu or in <br> the “Vocabulary” tab.
     - Apply this from row `3-1522` (select range before, or apply after by copy/pasting updated cell) in the applicable column.
   - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
+- [ ] Log changes in the active "release notes" issue.
 
 ## Repository Release
 - [ ] Upload updated **"Excel Template"**.
