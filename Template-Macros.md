@@ -2,7 +2,7 @@ The Microsoft Excel Macro-Enabled Workbook file `.xlsm` format stores Visual Bas
 
 ## Troubleshooting
 
-### Within the worksheet
+### Within the Worksheet
 
 By default, when you first open a macro-enabled workbook you’ll see a yellow “SECURITY WARNING” bar appear just underneath the ribbon.  Clicking the “Enable Content” button will enable macros. (source: https://www.automateexcel.com/macros/enable-macros/)
 
@@ -10,6 +10,9 @@ By default, when you first open a macro-enabled workbook you’ll see a yellow �
 
 Find the file on your computer, right-click and select "Properties". Navigate to "Security: This file came from another computer and might be blocked to help protect this computer." and select "Unblock".
 
+### Add a Trusted Location
+
+If you consistently save the template is a specific folder, or access via a GitHub repository clone, you can follow the "Add a new Trusted Location" on this page: https://www.automateexcel.com/macros/enable-macros/
 
 ## Template VBA Code
 
