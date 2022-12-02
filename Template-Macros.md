@@ -221,7 +221,7 @@ Private Sub Worksheet_Change(ByVal Target As Range)
 End Sub
 ```
 
-### Strain and Isolate Information
+#### Strain and Isolate Information
 
 ```
 'Strain and Isolate Information
@@ -294,7 +294,7 @@ Private Sub Worksheet_Change(ByVal Target As Range)
 End Sub
 ```
 
-### Sequence Information
+#### Sequence Information
 
 ```
 'Sequence Information
@@ -435,7 +435,7 @@ End Select
 End Sub
 ```
 
-### AMR Phenotypic Test Information
+#### AMR Phenotypic Test Information
 ```
 'AMR Phenotypic Test Information
 
