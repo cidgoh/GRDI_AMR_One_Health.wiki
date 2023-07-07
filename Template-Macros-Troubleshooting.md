@@ -6,9 +6,13 @@ The Microsoft Excel Macro-Enabled Workbook file `.xlsm` format stores Visual Bas
 
 By default, when you first open a macro-enabled workbook you’ll see a yellow “SECURITY WARNING” bar appear just underneath the ribbon.  Clicking the “Enable Content” button will enable macros. (source: https://www.automateexcel.com/macros/enable-macros/)
 
+If you instead see a red "SECURITY RISK" warning proceed to the next troubleshooting section.
+
 ### File Explorer (Windows)
 
-Find the file on your computer, right-click and select "Properties". Navigate to "Security: This file came from another computer and might be blocked to help protect this computer." and select "Unblock".
+![Excel Red Banner Warning: SECURITY RISK Microsoft has blocked macros from running because the source of this file is untrusted](https://github.com/pha4ge/contextual_data_QC_tags/assets/48695054/423c7795-3eff-4e3d-8ca4-65f54d4c4d96)
+
+To resolve this issue, find the file on your computer, right-click and select "Properties". Navigate to "Security: This file came from another computer and might be blocked to help protect this computer." and select "Unblock".
 
 ### Add a Trusted Location
 
