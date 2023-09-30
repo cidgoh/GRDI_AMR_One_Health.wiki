@@ -47,9 +47,9 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - Do not include "Editor Note" column
   - Clean up formatting (if applicable)
   - Versioning `x.y.z` (same as template)
-- [ ] Upload updated **"Curation SOP"**.
+- [ ] Upload updated **"[Curation SOP](https://docs.google.com/document/d/1AE53-gF2K-6Zd8SimvHrQN-wEXBeNrDqa_fK54-Dpvs/edit?usp=sharing)"**.
   - Versioning `x.y` (same as template, minus "z" changes since those don't come up in the protocol")
-- [ ] Upload updated **"New Term Request SOP"**.
+- [ ] Upload updated **"[New Term Request SOP](https://docs.google.com/document/d/11pQAMk1nMJBuHNEif0d8s64LarfEvqtSBEWG3ZImv84/edit?usp=sharing)"**.
   - Versioning `x.y` (independent versioning since changes to the specification/template doesn't impact this protocol)
 - [ ] **Draft a new release** ([Example](https://github.com/cidgoh/GRDI_AMR_One_Health/releases/tag/v4.2.1)):
   - [ ] Release title: `GRDI-AMR specification package #.#.#`
