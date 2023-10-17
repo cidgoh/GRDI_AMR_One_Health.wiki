@@ -1,16 +1,5 @@
 Protocols for updating GRDI-AMR-One-Health specification and repository resources.
 
-## Release Notes
-- [ ] When you start making changes to the specification package after a release, open a new [Release Note Tracking](https://github.com/cidgoh/GRDI_AMR_One_Health/issues/new/choose) issue.
-- [ ] If you know what your release version will be, update the `#.#.#` accordingly. Otherwise leave it be for now (see "Repository Release" protocol for versioning information).
-- [ ] Log all Updated / Template Fixes:
-- [ ] Log all Specification / Reference Guide / Protocol Changes
-- [ ] Right before release:
-  - [ ] Update the issue release note `#.#.#` (see "Repository Release" protocol for versioning information).
-  - [ ] Make sure the issue #number is mentioned in the new release notes
-- [ ] After release:
-  - [ ] Close the release note issue thread. It will remain linked to the release.
-
 ## New Fields
 - [ ] Add to **"Field Reference Guide"** in the **"GRDI Master Reference Guide"** gSheet.
   - Indicate if release included `label` and `ID` under "Editor Note" column.
