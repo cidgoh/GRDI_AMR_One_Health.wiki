@@ -12,6 +12,10 @@
 
 ## Tips/Tricks
 
+### Getting Started
+
+Start with recording the changes in the release notes and updating the DataHarmonizer template. This will likely help you iron out the release version number which you can label the GitHub branch as when you go about update the Excel template.
+
 ### Reference Guide Class Level Tracking
 
 You'll want to track the changes in the reference guide as you go. I.e. update the "Version Tracking" information within the sheet and in the release notes issue. If you are updating this after integrating all template changes, you can immediately put whatever the expected release number will be. If you aren't sure what the final release number is yet, use a placeholder of some sort (that doesn't appear anywhere else in these columns) and then use "Find and replace" to update it to the final value before final release preparation.
