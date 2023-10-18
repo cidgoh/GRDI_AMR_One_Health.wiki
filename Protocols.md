@@ -32,6 +32,7 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
 - [ ] Upload updated **"Excel Template"**.
   - Versioning `x.y.z`
 - [ ] Upload updated **"[Reference Guides](https://docs.google.com/spreadsheets/d/1crc7yQtd8aj5LJYyeDMrNWqUO-o9ulKRkSqAub-51gg/edit?usp=sharing)"** (TSV & PDF).
+  - Update the `Version Tracking` tab
   - Make sure "text wrap" is on before export so all contents are legible in the PDF
   - Do not include "Editor Note" column
   - Clean up formatting (if applicable)
