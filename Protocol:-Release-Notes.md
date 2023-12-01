@@ -5,6 +5,7 @@
 - [ ] Log all Updated / Template Fixes:
 - [ ] Log all Specification / Reference Guide / Protocol Changes
 - [ ] Right before release:
+  - [ ] Review [release prep protocols](https://github.com/cidgoh/GRDI_AMR_One_Health/wiki/Protocols#repository-release)
   - [ ] Update the issue release note `#.#.#` (see "Repository Release" protocol for versioning information).
   - [ ] Make sure the issue #number is mentioned in the new release notes
 - [ ] After release:
