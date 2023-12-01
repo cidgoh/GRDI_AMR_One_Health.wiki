@@ -28,14 +28,14 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - [ ] **TEST:** Input valid values for an entire row in the applicable "group" tab and the "strain and isolate information" tab then double check that they appear on the "Merged Sheet" tab.
 - [ ] Log changes in the active "release notes" issue.
 
-## Repository Release
+## Repository Release Prep
 - [ ] Upload updated **"Excel Template"**.
   - Versioning `x.y.z`
 - [ ] Upload updated **"[Reference Guides](https://docs.google.com/spreadsheets/d/1crc7yQtd8aj5LJYyeDMrNWqUO-o9ulKRkSqAub-51gg/edit?usp=sharing)"** (TSV & PDF).
   - Update the `Version Tracking` tab
   - Make sure "text wrap" is on before export so all contents are legible in the PDF
   - Do not include "Editor Note" column
-  - Clean up formatting (if applicable)
+  - Clean up formatting (if applicable) e.g. colour formatting for new IDs etc
   - Versioning `x.y.z` (same as template)
 - [ ] Upload updated **"[Metadata Curation SOP](https://docs.google.com/document/d/1AE53-gF2K-6Zd8SimvHrQN-wEXBeNrDqa_fK54-Dpvs/edit?usp=sharing)"** & **"[DataHarmonizer Curation SOP](https://docs.google.com/document/d/1rF73SMpXa9pFRueYI8t-hV6g-0X9e0IWnS_amrcDz3c/edit?usp=sharing)"**.
   - Versioning `x.y` (same as template, minus "z" changes since those don't come up in the protocol")
