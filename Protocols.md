@@ -39,6 +39,10 @@ Protocols for updating GRDI-AMR-One-Health specification and repository resource
   - Versioning `x.y.z` (same as template)
 - [ ] Upload updated **"[Metadata Curation SOP](https://docs.google.com/document/d/1AE53-gF2K-6Zd8SimvHrQN-wEXBeNrDqa_fK54-Dpvs/edit?usp=sharing)"** & **"[DataHarmonizer Curation SOP](https://docs.google.com/document/d/1rF73SMpXa9pFRueYI8t-hV6g-0X9e0IWnS_amrcDz3c/edit?usp=sharing)"**.
   - Versioning `x.y` (same as template, minus "z" changes since those don't come up in the protocol")
+  - [ ] Additionally: Make a Pull Request (PR) that updates the pathogen-genomics-package version of the SOP.
+    - Make a new branch (e.g. `grdi-sop-x.y`)
+    - Save over the current `SOP.pdf` file with the latest SOP in https://github.com/cidgoh/pathogen-genomics-package/tree/main/templates/grdi; do not change the file name from `SOP.pdf` or The DataHarmonizer will not reference it.
+    - Make PR and add a link to the request on the #grdi CIDGOH Slack channel.
 - [ ] Upload updated **"[New Term Request SOP](https://docs.google.com/document/d/11pQAMk1nMJBuHNEif0d8s64LarfEvqtSBEWG3ZImv84/edit?usp=sharing)"**.
   - Versioning `x.y` (independent versioning since changes to the specification/template doesn't impact this protocol)
 - [ ] **Draft a new release** ([Example](https://github.com/cidgoh/GRDI_AMR_One_Health/releases/tag/v7.7.5)):
