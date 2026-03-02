@@ -1,5 +1,5 @@
 ## The DataHarmonizer - Getting Started: Installation
-An instructional video demonstrating how to download The DataHarmonizer application from GitHub and load it on your computer using the pathogen-genomics-package repository. Duration of 1:49 minutes.
+An instructional video demonstrating how to download The DataHarmonizer application from GitHub and load it on your computer using the [pathogen-genomics-package](https://github.com/cidgoh/pathogen-genomics-package) repository. Duration of 1:49 minutes.
 
 [<img width="800" height="450" alt="The DataHarmonizer - Getting Started: Installation" src="https://github.com/user-attachments/assets/779fdb8b-d064-484e-b228-18b04082a418" />](https://youtu.be/DRzVtS1m2ow)
 
